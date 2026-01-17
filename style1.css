@@ -1,0 +1,29 @@
+
+.heading {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #ffde59;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+.heading h1{
+  font-size: 4rem;
+  text-shadow: 0 0 10px #ffde59, 0 0 20px #ffab40, 0 0 30px #ff6e40;
+}
+p{
+  font-size: 1.5rem;
+  text-shadow: 0 0 10px #ffde59, 0 0 20px #ffab40, 0 0 30px #ff6e40;
+}
+
+/* Glow animation */
+@keyframes glow {
+  0% {
+    text-shadow: 0 0 10px #ffde59, 0 0 20px #ffab40, 0 0 30px #ff6e40, 0 0 40px #ffab40, 0 0 50px #ff6e40;
+  }
+  100% {
+    text-shadow: 0 0 20px #ffde59, 0 0 30px #ffab40, 0 0 40px #ff6e40, 0 0 50px #ffab40, 0 0 60px #ff6e40;
+  }
+}
